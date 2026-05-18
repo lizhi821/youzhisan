@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "宋体", "微软雅黑", serif;
+    background-color: #f9f3e6;
+    color: #444;
+    line-height: 1.8;
+}
+
+/* 导航栏样式 */
+.navbar {
+    background-color: #7c2c2b !important;
+}
+.navbar-brand {
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+.navbar-dark .nav-link {
+    color: #fff !important;
+    font-size: 17px;
+    margin: 0 8px;
+}
+.navbar-dark .nav-link:hover {
+    color: #ffdf98 !important;
+}
+
+/* 古风标题 */
+.g-title {
+    color: #7c2c2b;
+    border-bottom: 2px solid #cfa978;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+/* 卡片悬浮动画 */
+.um-card {
+    border: none;
+    box-shadow: 0 3px 12px #ddd;
+    transition: all 0.35s ease;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.um-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #ccc;
+}
+
+/* 轮播图尺寸 */
+.carousel-item img {
+    height: 520px;
+    object-fit: cover;
+}
+
+/* 底部页脚 */
+footer {
+    background-color: #7c2c2b;
+    color: #fff;
+    padding: 35px 0;
+    margin-top: 60px;
+    text-align: center;
+}
+
+/* 回到顶部按钮 */
+.back-top {
+    position: fixed;
+    right: 25px;
+    bottom: 30px;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    background: #7c2c2b;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+    z-index: 999;
+}
+
+/* 按钮通用样式 */
+.btn-red {
+    background-color: #7c2c2b;
+    color: #fff;
+}
+.btn-red:hover {
+    background-color: #652221;
+    color: #fff;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留言互动 - 油纸伞</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href=" ">江南油纸伞</a >
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">网站首页</a ></li>
+                <li class="nav-item"><a class="nav-link" href="culture.html">文化溯源</a ></li>
+                <li class="nav-item"><a class="nav-link" href="works.html">精品伞作</a ></li>
+                <li class="nav-item"><a class="nav-link" href="craft.html">制作工艺</a ></li>
+                <li class="nav-item"><a class="nav-link active" href="message.html">留言互动</a ></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="g-title">非遗文化交流留言区</h2>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form id="msgForm" class="p-5 bg-white rounded shadow-lg">
+                    <div class="mb-4">
+                        <label class="form-label fs-6">您的姓名</label>
+                        <input type="text" class="form-control" id="username" placeholder="请输入姓名">
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label fs-6">兴趣爱好</label>
+                        <input type="text" class="form-control" placeholder="选填，例如汉服、传统文化等">
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label fs-6">留言心得</label>
+                        <textarea class="form-control" rows="6" id="msgText" placeholder="写下你对油纸伞非遗文化的看法、感受与建议"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-red w-100 fs-5">提交留言</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h4>双人小组非遗文化宣传网站</h4>
+    <p>组长：李雪 &nbsp;&nbsp; 组员：刘婷</p >
+</footer>
+<a href="#" class="back-top">↑</a >
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// 表单提交弹窗交互
+document.getElementById('msgForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    alert('留言提交成功！感谢关注中华非遗油纸伞文化！');
+    this.reset();
+})
+// 回到顶部
+document.querySelector('.back-top').addEventListener('click',function(e){
+    e.preventDefault();
+    window.scrollTo({top:0,behavior:'smooth'});
+})
+</script>
+</body>
+</html>
